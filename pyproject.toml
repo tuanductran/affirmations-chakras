@@ -33,7 +33,7 @@ dev = [
     "pytest>=9.0.3,<10",
     "pytest-cov>=6.2,<8",
     "ruff>=0.17,<0.18",
-    "ty>=0.0.1,<1",
+    "ty>=1.4,<2",
 ]
 
 [tool.hatch.build.targets.wheel]
